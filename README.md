@@ -7,7 +7,7 @@ Universal template for PNPM workspace packages.
 Clone this template into your monorepo:
 
 ```bash
-npx degit your-username/workspace-package-template packages/your-package-name
+pnpx degit dennisofficial/workspace-package-template ./folder
 ```
 
 Then update:
