@@ -22,7 +22,7 @@
     "src"
   ],
   "scripts": {
-    "build": "pnpm tsup && pnpm install --prefer-offline --ignore-scripts --frozen-lockfile",
+    "build": "pnpm tsup",
     "dev": "nodemon",
     "prepare": "tsup"
   },
